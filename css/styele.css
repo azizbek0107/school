@@ -1,0 +1,339 @@
+    @import url('https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+    @import url('https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+}
+header{
+    background-color: #74C69D;
+}
+nav .container{
+    display: flex; 
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+}
+nav .container ul {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    list-style: none;
+}
+nav .container ul li a {
+    text-decoration: none;
+    color: white;
+}
+.hero .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px 0;
+}
+.hero .container .hero_info{
+    width:40%;
+}
+.hero .container .heroimg{
+    width:55%;
+}
+.hero .container .hero_info img{
+    width:100%;
+}
+.hero_info h4{
+    letter-spacing: 5px;
+    font-family: "Work Sans", sans-serif;
+    color: #fff;
+    font-weight: 700;
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+.hero_info h1{
+    width: 80%;
+    font-weight: 700;
+    font-size:40px;
+    color: #fff;
+    margin-bottom: 30px;
+}
+.hero_info p{
+    width: 80%;
+    font-weight: 400;
+    font-size: 15px;
+    color: #FFFFFFBF;
+    margin-bottom: 20px;
+}
+.hero_btn{
+    border-radius: 10px;
+    border-color: #fff;
+    border: none;
+    font-size:20px;
+    font-weight: 400;
+    padding: 10px 40px;
+}
+.menu{
+    display: none;
+}
+.style .container{
+    padding: 50px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.styleimg{
+    width: 45%;
+}
+.styleimg img{
+    width: 100%;
+}
+.style_info{
+    width: 45%;
+}
+.style_info h1{
+    color: #000;
+    font-weight: 700;
+    font-size: 40px;
+    font-family: "Crimson Text", serif;
+    margin-bottom: 20px;
+}
+.style_info p{
+    color: #21252980;
+    font-weight: 400;
+    font-size: 15px;
+    margin-bottom: 30px;
+}
+.style_btn{
+    border: none;
+    border-radius: 10px;
+    padding: 10px 40px;
+    background-color: #000;
+    color: #fff;
+}
+.box .container{
+    padding: 50px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.box_title{
+    width: 45%;
+}
+.box_title h1{
+    color: #000;
+    font-weight: 700;
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+.box_title p{
+    color: #21252980;
+    font-weight: 400;
+    font-size: 15px;
+    margin-bottom: 30px;
+}
+.boxbtn{
+    border: none;
+    border-radius: 10px;
+    padding: 10px 40px;
+    background-color: #000;
+    color: #fff; 
+}
+.boximg{
+    width: 45%;
+}
+.boximg img{
+    width: 100%;
+}
+.customer .container{
+    padding: 50px 0;
+}
+.customer .container .team{
+    letter-spacing:3px;
+    text-transform: uppercase;
+    text-align: center;
+    font-weight: 700;
+    font-size: 16px;
+    color: #74C69D;
+    margin-bottom: 20px;
+}
+.customer .container h2{
+    text-align: center;
+    font-weight: 700;
+    font-style: 40px;
+    margin-bottom:20px;
+}
+.customer .container .our{
+    margin: 0 auto;
+    width: 25%;
+    text-align: center;
+    font-weight: 400;
+    font-style: 16px;
+    margin-bottom: 40px;
+}
+.customertitle{
+    display: flex;
+    align-items: center;
+    justify-content:space-between;
+}
+.customer_title{
+    margin: 0 auto;
+    padding: 10px;
+    width:23%;
+    transition: all 0.3 ease-in-out;
+}
+.customer_title:hover{
+    box-shadow: 2px 2px 10px #00000021;
+}
+.customer_title img{
+    display: block;
+    margin: 0 auto;
+    margin-bottom: 15px;
+}
+.customer_title h4{
+    margin-bottom: 10px;
+    font-weight: 700;
+    font-size: 24px;
+}
+
+.customer_title p{
+    font-weight: 400;
+    font-size: 16px;
+}
+footer{
+    background-color: #74C69D;
+}
+footer .container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 0;
+}
+footer .container .emg{
+    color: #fff;
+}
+.gmail{
+    color: #fff;
+}
+@media (max-width:1200px){
+    nav .container{
+        padding: 20px;
+    }
+    .hero .container{
+        padding:  20px;
+    }
+    .hero .container .heroimg{
+        width: 100%;
+    }
+    .hero .container .heroimg img{
+        width: 100%;
+    }
+    .style .container{
+        padding: 50px 20px;
+    }
+    .box .container{
+        padding: 50px 20px;
+    }
+    .box_title{
+        width: 100%;
+    }
+    .boximg{
+        width: 100%;
+    }
+}
+@media (max-width:700px){
+    nav .logo img{
+        width:100px;
+    }
+    nav .container{
+        padding: 20px;
+    }
+    .menu{
+        display: block;
+    }
+    nav .container ul {
+        display: none;
+    }
+    .hero .container{
+        flex-direction: column-reverse;
+        padding:  20px;
+    }
+    .hero .container .heroimg{
+        width: 100%;
+    }
+    .hero .container .heroimg img{
+        width: 100%;
+    }
+    .hero .container .hero_info {
+        width: 100%;
+        padding: 50px 0;
+    }
+    .hero_info h4{
+        width: 100%;
+        font-weight: 700;
+        font-size: 16px;
+    }
+    .hero_info h1{
+        width: 100%;
+        font-weight: 700;
+        font-style: 28px;
+    }
+    .hero_info p{
+        width: 100%;
+    }
+    .style .container{
+        flex-direction: column;
+        padding: 50px 20px;
+    }
+    .styleimg{
+        width: 100%;
+        margin-bottom: 20px;
+    }
+    .style_info{
+        width: 100%;
+    }
+    .style_info h1{
+        width: 70%;
+        font-weight: 700;
+        font-size: 24px;
+     }
+     .style_info p{
+        width: 70%;
+        font-weight: 400;
+        font-size: 15px;
+     }
+    .box .container{
+        flex-direction: column-reverse;
+    }
+    .boximg{
+        width: 100%;
+        margin-bottom: 20px;
+    }
+    .box_title{
+        width: 100%;
+    } 
+    .box_title h1{
+        width: 80%;
+        font-weight: 700;
+        font-size:24px;
+    }
+    .box_title p{
+        width: 80%;
+        font-weight: 400;
+        font-size:15px;
+    }
+    .customer .container p{
+        width: 80%;
+    }
+    .customertitle{
+        padding: 50px ;
+        flex-direction: column;
+        gap: 50px;
+    }
+    .customer_title{
+        width: 100%;
+    }
+    footer .container{
+        flex-direction: column;
+    }
+}
